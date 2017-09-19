@@ -11,8 +11,3 @@ Cada issue é como uma tarefa que precisa ser cumprida, ela vai ser atribuída �
  1. Você deverá criar uma branch nova a partir da master;
  2. Atribuir seu nome nela;
  3. Quando terminar o trabalho você deverá marcar a issue com "Needs Review" e criar um Pull Request da sua branch para a master, caso haja conflitos resolva-os.
-
-
-# Outras páginas #
- - [Componentes do Jogo](https://bitbucket.org/controlf13/thepixeldeath/wiki/Componentes%20do%20Jogo)
- - [Padrões de Desenvolvimento](https://bitbucket.org/controlf13/thepixeldeath/wiki/Padr%C3%B5es%20de%20Desenvolvimento)
