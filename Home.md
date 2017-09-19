@@ -9,5 +9,8 @@
 Cada issue é como uma tarefa que precisa ser cumprida, ela vai ser atribuída à uma pessoa, e será classificada de acordo com o tipo(bug, enhacement, task...), prioridade(major, critical, minor...) e serão agrupadas em milestones, os milestones serão usados para sabermos quais issues devem ser feitas para concluir cada sprint(prazo de 2 semanas). Ao iniciar o trabalho em uma issue
 
  1. Você deverá criar uma branch nova a partir da master;
- 2. Atribuir seu nome nela;
- 3. Quando terminar o trabalho você deverá marcar a issue com "Needs Review" e criar um Pull Request da sua branch para a master, caso haja conflitos resolva-os.
+ 2. Atribuir seu nome na issue;
+ 3. Marcar a issue com "in progress";
+ 4. Quando terminar o trabalho você deverá marcar a issue com "needs review" e criar um Pull Request da sua branch para a master, caso haja conflitos resolva-os.
+
+Caso tenha alguma dúvida em relação a issue faça um comentário na issue e marque com "question";
